@@ -1,0 +1,40 @@
+{
+  "name": "Enxadria",
+  "short_name": "Enxadria",
+  "lang": "pt-BR",
+  "description": "Estude aberturas, pratique finais e jogue contra o Stockfish.",
+  "id": "/enxadria/",
+  "start_url": "/enxadria/",
+  "scope": "/enxadria/",
+  "display": "standalone",
+  "theme_color": "#11694f",
+  "background_color": "#f5f7f4",
+  "icons": [
+    {
+      "src": "icone-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icone-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icone-mask.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Finais",
+      "url": "/enxadria/finais/"
+    },
+    {
+      "name": "Treino de coordenadas",
+      "url": "/enxadria/casas/"
+    }
+  ]
+}
