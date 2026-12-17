@@ -186,18 +186,8 @@ details{margin:12px 0}
 .expand{text-align:right}
 #coordinates .arena{--board:min(745px,calc(100vw - 495px),max(480px,100dvh - 130px));grid-template-columns:var(--board) 390px;align-items:start;justify-content:center;padding:28px 0;gap:36px}
 .practice{box-shadow:0 4px 14px #24493212}
-#coordinates .round,.ranking{padding:22px 24px;background:white;border:1px solid var(--line);border-radius:18px;box-shadow:0 2px 5px #112f2210}
-.ranking{margin-top:16px}
-.ranking h3,.scoreline,.scoreline div{display:flex;align-items:center;gap:8px;margin:0}
-.ranking h3{font-size:19px;margin-bottom:6px}
-.ranking small{font-size:13px;display:block}
-.ranking table{width:100%;margin:12px auto;text-align:left;border-collapse:collapse;font-size:14px}
-.ranking th,.ranking td{padding:6px 4px;border-bottom:1px solid var(--line);overflow-wrap:anywhere;max-width:130px}
-.ranking th{color:var(--muted)}
-.ranking tr td:nth-child(n+3),.ranking th:nth-child(n+3){text-align:right}
-.round label{display:block;font-weight:700}
-.round input{margin-top:5px;padding:9px;font-weight:500}
-.playing .ranking{display:none}
+#coordinates .round{padding:22px 24px;background:white;border:1px solid var(--line);border-radius:18px;box-shadow:0 2px 5px #112f2210}
+.scoreline,.scoreline div{display:flex;align-items:center;gap:8px;margin:0}
 #coordinates.playing .arena{align-items:center}
 .scoreline{justify-content:space-between;font-weight:650;color:var(--green)}
 .scoreline .count{font-size:24px}
@@ -215,7 +205,7 @@ details{margin:12px 0}
 #coordinates .prompt strong{font-size:36px}
 #coordinates .running+.outline{width:94%}
 #coordinates.finished .practice{width:min(94%,345px)}
-#coordinates .round,.ranking{padding:17px}
+#coordinates .round{padding:17px}
 }
 @media(max-height:560px) and (orientation:landscape){
 #coordinates.playing .arena{display:grid;grid-template-columns:min(52vw,calc(100dvh - 85px)) minmax(0,325px);padding:5px;max-width:none}
@@ -459,7 +449,6 @@ dialog:has(.catalog) input{position:sticky;top:65px;z-index:3;background:white;b
 .catalog h3{top:114px;z-index:2}
 .catalog button b{font-size:16px}
 .catalog .list button:hover{border-radius:10px}
-#coordinates .round input{font-size:16px}
 #coordinates .round button+.outline{margin-left:0}
 @media(min-width:901px){
 .reader{margin-top:18px;grid-template-columns:minmax(0,min(49%,max(410px,100dvh - 328px))) minmax(0,540px);justify-content:center}
@@ -502,7 +491,6 @@ dialog:has(.catalog) input{position:sticky;top:65px;z-index:3;background:white;b
 #coordinates .round button+.outline{margin-left:0}
 #coordinates.playing .running+.outline{margin-left:auto;margin-right:auto}
 #coordinates.finished .rail{order:-1}
-#coordinates.finished .ranking{margin-top:10px}
 }
 .catalog .list button[hidden],.catalog section[hidden]{display:none}
 @media(pointer:coarse){
